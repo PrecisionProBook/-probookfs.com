@@ -141,7 +141,7 @@
       font-size: 0.95rem;
     }
 
-    /* Subtle Disclaimer */
+    /* SERVICE DISCLAIMER */
     .service-disclaimer {
       margin-top: 45px;
       font-size: 13px;
@@ -153,16 +153,109 @@
     }
 
     /* ABOUT US */
-    .cta {
-      background: #1f1f1f;
-      color: white;
-      flex-direction: column;
-      padding: 120px 20px 80px;
+    .about {
+      background: #f8f6f2;
+      color: #242424;
+      padding: 120px 40px;
+      text-align: left;
     }
 
-    .cta p {
-      color: #ddd;
-      margin-bottom: 16px;
+    .about-inner {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .about-eyebrow {
+      display: block;
+      color: #8a8175;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .about h1 {
+      color: #222;
+      font-size: 42px;
+      font-weight: 400;
+      letter-spacing: -1px;
+      margin-bottom: 28px;
+    }
+
+    .about-layout {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 85px;
+      align-items: center;
+    }
+
+    .about-copy p {
+      color: #55514b;
+      font-size: 16px;
+      line-height: 1.9;
+      margin-bottom: 20px;
+      max-width: 610px;
+    }
+
+    .about-copy p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* PROFESSIONAL CREDENTIAL */
+    .credential {
+      border-top: 1px solid #d9d3ca;
+      border-bottom: 1px solid #d9d3ca;
+      padding: 30px 0;
+      text-align: left;
+    }
+
+    .credential-label {
+      display: block;
+      color: #898176;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .credential-name {
+      color: #282828;
+      font-size: 29px;
+      font-weight: 500;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+
+    .credential-title {
+      color: #666057;
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .credential-divider {
+      width: 42px;
+      height: 1px;
+      background: #a69b8d;
+      margin-bottom: 20px;
+    }
+
+    .credential-organization {
+      color: #343434;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 1.2px;
+    }
+
+    .credential-description {
+      color: #898176;
+      font-size: 11px;
+      letter-spacing: 1px;
+      margin-top: 7px;
+      text-transform: uppercase;
     }
 
     /* CONTACT */
@@ -257,6 +350,31 @@
         font-size: 0.9rem;
       }
 
+      .about {
+        padding: 85px 25px;
+      }
+
+      .about h1 {
+        font-size: 32px;
+      }
+
+      .about-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .about-copy p {
+        font-size: 15px;
+      }
+
+      .credential {
+        padding: 25px 0;
+      }
+
+      .credential-name {
+        font-size: 25px;
+      }
+
       .cta {
         padding: 80px 20px;
       }
@@ -264,6 +382,14 @@
       .service-disclaimer {
         font-size: 12px;
         margin-top: 35px;
+      }
+
+      nav {
+        gap: 18px;
+      }
+
+      nav a {
+        font-size: 13px;
       }
     }
   </style>
@@ -332,14 +458,47 @@
   </div>
 </section>
 
-<section id="about" class="cta fade-up">
-  <h1>About Us</h1>
-  <p>
-    At <strong>Precision ProBook Financial Solutions</strong>, we are dedicated to delivering accurate and reliable financial services for individuals, families, and businesses. Our team ensures clarity and precision in bookkeeping and tax preparation.
-  </p>
-  <p>
-    We value integrity, accuracy, and personalized service, helping you maintain well-organized financial records and meet your tax filing needs with confidence.
-  </p>
+<section id="about" class="about">
+  <div class="about-inner fade-up">
+
+    <span class="about-eyebrow">About Precision ProBook</span>
+
+    <h1>Built on precision. Grounded in trust.</h1>
+
+    <div class="about-layout">
+
+      <div class="about-copy">
+        <p>
+          At <strong>Precision ProBook Financial Solutions</strong>, we are committed to providing accurate, dependable financial services for individuals, families, and businesses.
+        </p>
+
+        <p>
+          We believe that good financial management begins with organized records, attention to detail, and clear communication. Our approach is guided by integrity, professionalism, and a genuine commitment to every client we serve.
+        </p>
+      </div>
+
+      <div class="credential">
+
+        <span class="credential-label">Professional Designation</span>
+
+        <div class="credential-name">Karlygash Galiyeva</div>
+
+        <div class="credential-title">
+          Certified Professional Bookkeeper
+        </div>
+
+        <div class="credential-divider"></div>
+
+        <div class="credential-organization">CPB Canada</div>
+
+        <div class="credential-description">
+          Professional Membership & Designation
+        </div>
+
+      </div>
+
+    </div>
+  </div>
 </section>
 
 <section id="contact" class="contact fade-up">
@@ -348,23 +507,23 @@
 
   <div class="chat-icons">
     <a href="https://wa.me/14317911305" target="_blank" rel="noopener noreferrer">
-      <img src="https://cdn.jsdelivr.net/npm/lucide-static/icons/message-circle.svg">
+      <img src="https://cdn.jsdelivr.net/npm/lucide-static/icons/message-circle.svg" alt="WhatsApp">
     </a>
 
     <a href="https://t.me/yourusername" target="_blank" rel="noopener noreferrer">
-      <img src="https://cdn.jsdelivr.net/npm/lucide-static/icons/send.svg">
+      <img src="https://cdn.jsdelivr.net/npm/lucide-static/icons/send.svg" alt="Telegram">
     </a>
 
     <a href="https://www.instagram.com/probookfinancialsolutions/" target="_blank" rel="noopener noreferrer" class="instagram">
-      <img src="https://cdn.jsdelivr.net/npm/lucide-static/icons/instagram.svg">
+      <img src="https://cdn.jsdelivr.net/npm/lucide-static/icons/instagram.svg" alt="Instagram">
     </a>
 
     <a href="mailto:ppbfinancialsolutionsinc@gmail.com">
-      <img src="https://cdn.jsdelivr.net/npm/lucide-static/icons/mail.svg">
+      <img src="https://cdn.jsdelivr.net/npm/lucide-static/icons/mail.svg" alt="Email">
     </a>
 
     <a href="tel:+14317911305">
-      <img src="https://cdn.jsdelivr.net/npm/lucide-static/icons/phone.svg">
+      <img src="https://cdn.jsdelivr.net/npm/lucide-static/icons/phone.svg" alt="Phone">
     </a>
   </div>
 </section>
